@@ -1,0 +1,16 @@
+/* Navy page title */
+h1 {
+    color: #1E3A8A;
+}
+
+/* Flagged cards waiting for review: red edge, light red fill */
+div[data-testid="stVerticalBlockBorderWrapper"]:has(button) {
+    border: 2px solid #DC2626;
+    border-left: 8px solid #DC2626;
+    background-color: #FEF2F2;
+}
+
+/* Headline numbers in navy so they stand out */
+div[data-testid="stMetricValue"] {
+    color: #1E3A8A;
+}

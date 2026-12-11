@@ -1,0 +1,19 @@
+# Data and model
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.3
+xgboost>=2.0
+joblib>=1.3
+shap>=0.44
+
+# API
+fastapi>=0.110
+uvicorn>=0.29
+requests>=2.31
+
+# Dashboard
+streamlit>=1.33
+
+# Testing
+pytest>=8.0
+httpx>=0.27
