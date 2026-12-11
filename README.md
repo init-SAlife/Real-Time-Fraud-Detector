@@ -57,8 +57,6 @@ More detail in [docs/architecture.md](docs/architecture.md).
 |---|---|
 | ![Performance](images/performance.png) | ![Cost chart](images/cost.png) |
 
-<!-- TODO: add these screenshots to images/ -->
-
 ## Key decisions
 
 - **Time-based split.** Training uses steps up to 600. The demo stream comes from after step 600, so the model is tested on the "future", like in real life.
